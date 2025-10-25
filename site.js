@@ -1,0 +1,1 @@
+console.log('Sơn Tùng M-TP site loaded');
